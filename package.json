@@ -1,0 +1,9 @@
+{
+  "name": "godrejbuilder-clone",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mirror of www.godrejbuilder.co.in with a local snapshot of its API",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
